@@ -1,0 +1,14 @@
+{
+  "name": "chatgpt-auto-scroll-userscript",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A lightweight userscript that scrolls ChatGPT conversations to the latest message.",
+  "scripts": {
+    "check": "node --check chatgpt-auto-scroll.user.js && node --check tests/userscript.test.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
